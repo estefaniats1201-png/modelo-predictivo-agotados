@@ -1,0 +1,15 @@
+{
+  "inicio": null,
+  "fin": null,
+  "referencias": {
+    "registros_totales": null,
+    "registros_incluidos": null,
+    "agotados": null,
+    "disponibles": null,
+    "registros_excluidos": null,
+    "pdv_distintos": null,
+    "codigos_producto_distintos": null,
+    "categorias_distintas": null,
+    "incluidos_categoria_faltante": null
+  }
+}

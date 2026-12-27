@@ -1,0 +1,25 @@
+# Lista de inclusión explícita; nuevos archivos requieren revisión.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/configuracion.ejemplo.json
+!/demo.py
+!/src/
+/src/*
+!/src/01_auditoria_extraccion.py
+!/src/02_consolidacion_y_normalizacion.py
+!/src/03_perfilamiento_calidad.py
+!/src/04_validacion_producto_y_temporal.py
+!/src/05A_conversion_parquet.py
+!/src/05_limpieza_y_desidentificacion.py
+!/src/06_analisis_exploratorio.py
+!/src/07_ingenieria_caracteristicas.py
+!/src/08_particion_temporal_y_preprocesamiento.py
+!/src/09_entrenamiento_modelos.py
+!/src/10_evaluacion_final.py
+!/src/11_preparacion_tablero_powerbi.py
+!/src/configuracion.py
+!/documentacion/
+/documentacion/*
+!/documentacion/metodologia.md
